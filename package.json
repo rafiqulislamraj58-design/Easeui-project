@@ -18,9 +18,10 @@
     },
     "./style.css": "./dist/index.css"
   },
-  "scripts": {
+"scripts": {
   "dev": "vite",
-  "build": "tsc -p tsconfig.lib.json && vite build",
+  "build": "vite build",
+  "build:lib": "cross-env BUILD_TARGET=lib tsc -p tsconfig.lib.json && cross-env BUILD_TARGET=lib vite build",
   "preview": "vite preview"
 },
   "peerDependencies": {
