@@ -83,7 +83,7 @@ const InputPage = () => {
                 label="Email"
                 type="email"
                 placeholder="Enter your email"
-             
+               
                 size="lg"
               />
             </div>
@@ -98,7 +98,8 @@ const InputPage = () => {
               <FloatingLabelInput label="Floating" placeholder="" />
               <InputWithIcon label="Search" icon={<Search />} />
               <PasswordInput label="Password" />
-              <NumberInput label="Age" onChange={(v) => console.log(v)} />
+              
+              <NumberInput label="Age" onChange={(v: any) => console.log(v)} />
             </div>
           </ComponentDemo>
         </div>

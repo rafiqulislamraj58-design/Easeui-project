@@ -16,7 +16,11 @@
     "outDir": "dist/types",
     "noEmit": false,
     "declarationMap": true,
-    "stripInternal": true
+    "stripInternal": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
   },
   "include": ["src"]
 }
